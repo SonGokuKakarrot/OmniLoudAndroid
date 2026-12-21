@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Omni Loud</string>
+    <string name="notification_channel_name">Omni Loud Floating Panel</string>
+    <string name="notification_channel_desc">Keeps the draggable Omni Loud control panel available over other apps.</string>
+    <string name="notification_title_active">Omni Loud is active</string>
+    <string name="notification_title_standby">Omni Loud is on standby</string>
+    <string name="notification_text">Floating controls ready. Tap to open console.</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="notification_action_toggle">Toggle</string>
+    <string name="cd_app_icon">Omni Loud audio emblem</string>
+    <string name="cd_drag_handle">Drag floating panel</string>
+    <string name="cd_collapse_panel">Collapse floating panel</string>
+    <string name="cd_expand_panel">Expand floating panel</string>
+    <string name="cd_close_panel">Close floating panel</string>
+    <string name="cd_master_switch">Master DSP power switch</string>
+</resources>
